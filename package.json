@@ -1,0 +1,23 @@
+{
+  "name": "erenflix-addon",
+  "version": "1.0.1",
+  "description": "ErenFlix status / branding addon for Stremio",
+  "main": "addon.js",
+  "scripts": {
+    "start": "node addon.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XxRennyyRenxX/erenflix-addon.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/XxRennyyRenxX/erenflix-addon/issues"
+  },
+  "homepage": "https://github.com/XxRennyyRenxX/erenflix-addon#readme",
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
